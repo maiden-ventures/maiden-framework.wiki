@@ -7,6 +7,17 @@ import maiden.processing.Validations._
 val x = "hello there"
 
 x.should(longer_than(5) and shorter_than(20))
+//com.twitter.util.Future[String] = ConstFuture(Return(hello there))
+
+val y = 100
+y.should(greater_than[Int](101))
+//com.twitter.util.Future[Int] = ConstFuture(Throw(io.finch.Error$$anon$1:  "100" should be greater than 100))
+
+//naming a non-endpoint value
+y.should("y")(greater_than[Int](101))
+//com.twitter.util.Future[Int] = ConstFuture(Throw(io.finch.Error$$anon$1:  y should be greater than 100))
+
+
 ```
 
 ##Numeric Validations
