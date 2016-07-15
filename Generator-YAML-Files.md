@@ -4,26 +4,22 @@ A Maiden Framework project can be fully generated from two very simple YAML file
 
 ```yaml
 app:
-   name: service
+   name: service #the name of the app
+   namespace: com.test #the app's namespace
    environment: development
-   namespace: com.test
-   payload_key: payload
-   port: 8000
-   users: True
-   security:
+   payload_key: payload #the key to use for JSON payloads
+   port: 8000 #what port to run on
+   users: True #whether to include a `users` table
+   #security is optional. If set requests will  need 
+   #to pass in either a header or a URL param  
+   security: 
      method: token
      header_name: X-MAIDEN-AT
      access_token: abcdefg
-     endpoints:
-       -create
-       -edit
-       -delete
-
  db:
-   driver: postgres
+   driver: postgres #or mysql (once it has been tested!)
    name: test
    user: test
    password: test
    host: localhost
-
 ```
