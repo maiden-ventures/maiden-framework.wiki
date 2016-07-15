@@ -124,18 +124,27 @@ param("ssn").should(social_security)
 ```scala
 param("p").should(must_match("[0-9]+"))
 ```
+##List Validations
+* `list_min
+```scala
+param("lst").should(list_min(3))
+```
 
+* `list_max`
+```scala
+param("lst").should(list_max(10))
+```
+
+* `list_contains`
+```scala
+param("lst").should(list_contains("some_value"))
+```
 
 ##Date Validations (Not implemented yet!)
 * `date`
 * `time`
 * `date_time`
 
-##List Validations
-* `list`
-* `list_min
-* `list_max`
-* `list_contains`
 
 
   
