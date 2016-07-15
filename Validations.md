@@ -15,22 +15,22 @@ param("start").should(negative[Int])
 
 * `less_than`
   ```scala 
-param("start").should(less_than[Int](100)
+param("start").should(less_than[Int](100))
 ```
 
 * `greater_than`
   ```scala
-param("start").should(greater_than[Int](10)
+param("start").should(greater_than[Int](10))
 ```
 
 * `between`
   ```scala
-param("start").should(between[Int](1,10)
+param("start").should(between[Int](1,10))
 ```
 
 * `one_of`
   ```scala 
-param("start").should(one_of[Int](1,2)
+param("start").should(one_of[Int](1,2))
 ```
 ##String Validations
 
