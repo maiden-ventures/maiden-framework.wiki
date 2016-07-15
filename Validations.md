@@ -29,6 +29,8 @@ Validations can:
 ```
 ##Numeric Validations
 
+(*NOTE* - `Numeric` validations require a type parameter but `String` validations do not)
+
 * `positive`
   ```scala 
 param("start").should(positive[Int])
