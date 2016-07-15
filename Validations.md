@@ -1,5 +1,14 @@
 Maiden Framework ships with a number of validations that can be used as either [Finch validators](https://github.com/finagle/finch/blob/master/docs/endpoint.md#validation) or for stock `Numeric` or `String` values (including `Option`s of those values).
 
+Example: 
+```scala
+import maiden.processing.Validations._
+
+val x = "hello there"
+
+x.should(longer_than(5) and shorter_than(20))
+```
+
 ##Numeric Validations
 
 * `positive`
