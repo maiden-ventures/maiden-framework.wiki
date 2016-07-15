@@ -3,13 +3,14 @@ Maiden Framework ships with a number of validations that can be used as either [
 ##Numeric Validations
 
 * `positive`
-  * param("start").should(positive[Int])
+  * ```scala 
+    param("start").should(positive[Int])```
 * `negative`
-  * param("start").should(negative[Int])
+  * ```param("start").should(negative[Int])```
 * `less_than`
-  * param("start").should(less_than[Int](100)
+  * ```param("start").should(less_than[Int](100)```
 * `greater_than`
-  * param("start").should(greater_than[Int](10)
+  * param("start").should(greater_than[Int](10)```
 * `between`
   * param("start").should(between[Int](1,10)
 * `one_of`
