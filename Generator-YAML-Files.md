@@ -14,7 +14,7 @@ app:
    #to pass in either a header or a URL param  
    security: 
      method: token #currently just token
-     param_name: token
+     param_name: token #the URL param for the access token
      header_name: X-MAIDEN-AT #the header for the access token
      access_token: abcdefg
  db:
