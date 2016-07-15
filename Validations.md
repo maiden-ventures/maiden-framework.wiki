@@ -4,7 +4,9 @@ Maiden Framework ships with a number of validations that can be used as either [
 
 * `positive`
   ```scala 
-param("start").should(positive[Int])```
+param("start").should(positive[Int])
+```
+
 
 * `negative`
   * ```param("start").should(negative[Int])```
