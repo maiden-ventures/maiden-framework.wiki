@@ -27,6 +27,8 @@ Validations can:
   ```scala
   paramOption("value").should(email and longer_than(5) and shorter_than(100) and contains("maiden.com"))
 ```
+
+
 ##Numeric Validations
 
 (*NOTE* - `Numeric` validations require a type parameter but `String` validations do not)
