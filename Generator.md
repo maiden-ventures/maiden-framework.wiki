@@ -1,1 +1,1 @@
-#Generator
+Maiden Framework comes with a script to generate a complete REST API from a set of [[YAML files|Generator-YAML-Files]]
