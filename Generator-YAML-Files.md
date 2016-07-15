@@ -24,3 +24,35 @@ app:
    password: test
    host: localhost
 ```
+
+#Model YAML File
+```yaml
+
+ - name: test 
+   columns:
+     - name: first_name
+       type: varchar
+       limit: 255
+       index: True
+       unique_index: True
+       #you can add validations here and they will automatically be 
+       #used in the generated endpoints
+       validations: 
+         - longer_than: 5
+         - shorter_than: 10
+
+ - name: Test2
+   columns:
+     - name: first_name
+       type: varchar
+       limit: 100
+       #you can create foreign key references here
+       references:
+         table: test
+         column: first_name
+         on_delete: cascade #default is SetDefault
+     - name: telephone
+       type: phone #will automatically add `phone` validations and formatters
+     - name: zip_code
+       type: postal_code
+```
