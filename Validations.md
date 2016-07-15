@@ -55,21 +55,76 @@ param("start").should(one_of[Int](1,2))
 ##String Validations
 
 * `non_empty`
+```scala
+param("firstName").should(non_empty)
+```
+
 * `is_empty`
+```scala
+param("firstName").should(is_empty)
+```
+
 * `longer_than`
+```scala
+param("firstName").should(longer_than(3))
+```
 * `shorter_than`
+```scala
+param("firstName").should(shorter_than(30))
+```
+
 * `min_length`
+```scala
+param("firstName").should(min_length(5))
+```
 * `max_length`
+```scala
+param("firstName").should(max_length(30))
+```
+
 * `contain`
+```scala
+param("firstName").should(contain("Glen"))
+```
+
 * `not_contain`
+```scala
+param("firstName").should(not_contain("red"))
+```
+
 * `one_of`
+```scala
+param("action").should(one_of("create,update"))
+```
+
 * `email`
+```scala
+param("email").should(email)
+```
 * `phone`
+```scala
+param("telephone").should(phone("US"))
+```
+
 * `url`
+```scala
+param("link").should(url)
+```
+
 * `postal_code`
+```scala
+param("zipCode").should(postal_code("US"))
+```
+
 * `social_security`
-* `matches`
+```scala
+param("ssn").should(social_security)
+```
 * `must_match`
+```scala
+param("p").should(must_match("[0-9]+"))
+```
+
 
 ##Date Validations (Not implemented yet!)
 * `date`
