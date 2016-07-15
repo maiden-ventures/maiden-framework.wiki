@@ -3,7 +3,7 @@ Maiden Framework ships with a number of validations that can be used as either [
 ##Numeric Validations
 
 * `positive`
-  * ```scala 
+  ```scala 
     param("start").should(positive[Int])```
 * `negative`
   * ```param("start").should(negative[Int])```
