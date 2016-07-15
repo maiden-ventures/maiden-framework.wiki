@@ -21,9 +21,9 @@
 
 * To add some data do:
 
-    ** `curl -H "Content-Type: application/json" -X PUT -H "X-MAIDEN-AT: abcdefg" -d '{"firstName": "test_user"}' http://localhost:7070/api/test`
+     `curl -H "Content-Type: application/json" -X PUT -H "X-MAIDEN-AT: abcdefg" -d '{"firstName": "test_user"}' http://localhost:7070/api/test`
 
-    ** `curl -H "Content-Type: application/json" -X PUT -H "X-MAIDEN-AT: abcdefg" -d '{"firstName": "test_user", "telephone": "206-300-2339", "zipCode": "98117"}' http://localhost:7070/api/test2`
+     `curl -H "Content-Type: application/json" -X PUT -H "X-MAIDEN-AT: abcdefg" -d '{"firstName": "test_user", "telephone": "206-300-2339", "zipCode": "98117"}' http://localhost:7070/api/test2`
 
 To view in your browser visit `http://localhost:7070/api/test/1?token=abcdefg` (NOTE -- token can be passed either in the headers or in the URL params)
 
