@@ -19,12 +19,19 @@ param("start").should(less_than[Int](100)
 ```
 
 * `greater_than`
-  * param("start").should(greater_than[Int](10)```
-* `between`
-  * param("start").should(between[Int](1,10)
-* `one_of`
-  * param("start").should(one_of[Int](1,2)
+  ```scala
+param("start").should(greater_than[Int](10)
+```
 
+* `between`
+  ```scala
+param("start").should(between[Int](1,10)
+```
+
+* `one_of`
+  ```scala 
+param("start").should(one_of[Int](1,2)
+```
 ##String Validations
 
 * `non_empty`
