@@ -13,8 +13,9 @@ app:
    #security is optional. If set requests will  need 
    #to pass in either a header or a URL param  
    security: 
-     method: token
-     header_name: X-MAIDEN-AT
+     method: token #currently just token
+     param_name: token
+     header_name: X-MAIDEN-AT #the header for the access token
      access_token: abcdefg
  db:
    driver: postgres #or mysql (once it has been tested!)
