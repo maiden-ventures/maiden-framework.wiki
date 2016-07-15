@@ -9,9 +9,15 @@ param("start").should(positive[Int])
 
 
 * `negative`
-  * ```param("start").should(negative[Int])```
+  ```scala
+param("start").should(negative[Int])
+```
+
 * `less_than`
-  * ```param("start").should(less_than[Int](100)```
+  ```scala 
+param("start").should(less_than[Int](100)
+```
+
 * `greater_than`
   * param("start").should(greater_than[Int](10)```
 * `between`
