@@ -41,7 +41,7 @@ app:
          - longer_than: 5
          - shorter_than: 10
 
- - name: Test2
+ - name: test2
    columns:
      - name: first_name
        type: varchar
