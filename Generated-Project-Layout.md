@@ -1,15 +1,17 @@
 Once you have generated a project using the `generate` script you will have a directory structure that looks like:
 
-`build.sbt`
+build.sbt
 
-`config`
+config
 
-    `launcher.conf` 
+    launcher.conf 
 
-    `logback.xml`
+    logback.xml
 
-    `maiden-development.conf`
+    maiden-development.conf
 
-`project`
-`src`
-`tools
+project
+
+src
+
+tools
