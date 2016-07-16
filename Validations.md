@@ -109,6 +109,11 @@ param("firstName").should(not_contain("red"))
 param("action").should(one_of("create,update"))
 ```
 
+* `matches`
+```scala
+param("p").should(matches("^[a-z0-9]*"))
+```
+
 * `email`
 ```scala
 param("email").should(email)
