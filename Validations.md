@@ -24,6 +24,7 @@ Validations can:
 
 * be used on any `String`, `Numeric`, or `Endpoint` value, including `Option`s
 * be chained together
+
   ```scala
   paramOption("value").should(email and longer_than(5) and shorter_than(100) and contains("maiden.com"))
 ```
