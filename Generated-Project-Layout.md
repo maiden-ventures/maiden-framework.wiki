@@ -2,9 +2,9 @@ Once you have generated a project using the `generate` script you will have a di
 
 `build.sbt`
 `config`
-  `launcher.conf` 
-  `logback.xml`
-  `maiden-development.conf`
+    `launcher.conf` 
+    `logback.xml`
+    `maiden-development.conf`
 `project`
 `src`
 `tools
