@@ -142,6 +142,9 @@ param("ssn").should(social_security)
 param("p").should(must_match("[0-9]+"))
 ```
 ##List Validations
+
+(*NOTE* -- in this context a 'list' is a string of values separated by a ',' like "apple,banana")
+
 * `list_min
 ```scala
 param("lst").should(list_min(3))
