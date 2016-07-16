@@ -4,11 +4,11 @@ build.sbt
 
 config
 
-    launcher.conf 
+  launcher.conf 
 
-    logback.xml
+  logback.xml
 
-    maiden-development.conf
+  maiden-development.conf
 
 project
 
